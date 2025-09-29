@@ -1,5 +1,3 @@
-# README-PRACTICE
-
 # 🎬 Netflix Clone – Java App (Learning Workbook)
 
 Welcome to your **Java + Markdown learning project**!  
@@ -10,9 +8,7 @@ This file is both a **README template** for your Netflix-style app and a **workb
 ## 📖 Project Overview
 This is a simple Netflix-like application built in Java. It allows users to browse movies, create watchlists, and stream trailers.
 
-👉 **Exercise:**  
-Write **one sentence** about what makes *your* version of this app unique.  
-Example: "_My Netflix clone focuses on anime content only._"
+What makes our Netflix clone very unique is it's wide variaty of movies and shows available to you for free.
 
 ## 🚀 Features
 - 🔍 Search for movies  
@@ -21,8 +17,8 @@ Example: "_My Netflix clone focuses on anime content only._"
 - 👤 User login & profiles  
 
 👉 **Exercise:**  
-Add **one new feature** you plan to build.  
-Example: `- 🌍 Multi-language subtitles`
+##We are also planning on to add this following features: 
+ '🌍 Multi-language subtitles`
 
 ---
 
