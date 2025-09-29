@@ -16,9 +16,8 @@ What makes our Netflix clone very unique is it's wide variaty of movies and show
 - ❤️ Add to favorites  
 - 👤 User login & profiles  
 
-👉 **Exercise:**  
-##We are also planning on to add this following features: 
- '🌍 Multi-language subtitles`
+## Future Features: 
+- 🌍 Multi-language subtitles
 
 ---
 
@@ -32,7 +31,11 @@ What makes our Netflix clone very unique is it's wide variaty of movies and show
 | React       | Frontend (optional) |
 
 👉 **Exercise:**  
-Add **one more tool** you’re using (e.g., Docker, Hibernate, AWS).  
+Add **one more tool** you’re using (e.g., Docker, Hibernate, AWS).
+## Tools:
+- Docker
+- Hibernate
+- AWS
 
 ---
 
